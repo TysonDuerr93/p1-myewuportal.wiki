@@ -1,5 +1,5 @@
-1. About/Bio/Resume
-2. Share
-3. Portfolio
-4. Contact
-5. ???
+1. About/Bio/Resume = Wallet
+2. Share = two whiskey glasses 
+3. Portfolio = camera
+4. Contact = pen / write 
+5. ??? = acoustic guitar
