@@ -2,4 +2,4 @@
 2. Share = two whiskey glasses 
 3. Portfolio = camera
 4. Contact = pen / write 
-5. ??? = acoustic guitar
+5. ??? = search magnifying glass
